@@ -1,4 +1,4 @@
-# trusgent-com
+# Trusgent
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-trusgent-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trusgent.com/
+Trusgent provides a trust infrastructure layer for the emerging agent economy, offering verifiable, structured identity, reputation, and trust scores for agents, businesses, and services. Their platform includes AgentID, AgentCert, AgentLedger, and mutual reviews, enabling AI and personal agents to discover, verify, and interact with trusted entities via open APIs and MCP tools. The company focuses on transparency, fairness, and machine‑readable data to support trustworthy AI applications and commerce.
+
+**Areas:** identity · trust layer · AI verification · agent infrastructure · open API · portable identifier
+
+## Trusgent on APIs.io
+
+Everything profiled for Trusgent is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trusgent-com/](https://apis.io/providers/trusgent-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Trusgent Agent Preview API](https://apis.io/apis/trusgent-com/trusgent-com-agent-preview-api/) — The Agent Preview API from Trusgent, for agent preview.
+- [Trusgent Agents API](https://apis.io/apis/trusgent-com/trusgent-com-agents-api/) — The Agents API from Trusgent, for agents.
+- [Trusgent B API](https://apis.io/apis/trusgent-com/trusgent-com-b-api/) — The B API from Trusgent, for b.
+- [Trusgent Companies Registry API](https://apis.io/apis/trusgent-com/trusgent-com-companies-registry-api/) — The Companies Registry API from Trusgent, for companies registry.
+- [Trusgent Rankings API](https://apis.io/apis/trusgent-com/trusgent-com-rankings-api/) — The Rankings API from Trusgent, for rankings.
+- [Trusgent Registry API](https://apis.io/apis/trusgent-com/trusgent-com-registry-api/) — The Registry API from Trusgent, for registry.
+- [Trusgent Search API](https://apis.io/apis/trusgent-com/trusgent-com-search-api/) — The Search API from Trusgent, for search.
+- [Trusgent T API](https://apis.io/apis/trusgent-com/trusgent-com-t-api/) — The T API from Trusgent, for t.
+- [Trusgent Verify API](https://apis.io/apis/trusgent-com/trusgent-com-verify-api/) — The Verify API from Trusgent, for verify.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trusgent Agentic Access](https://apis.io/agentic-access/trusgent-com/trusgent-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentPreview](https://apis.io/schemas/trusgent-com/trusgent-com-agent-preview/)
+- [MergedRegistryProfile](https://apis.io/schemas/trusgent-com/trusgent-com-merged-registry-profile/)
+- [RegistryRecord](https://apis.io/schemas/trusgent-com/trusgent-com-registry-record/)
+- [SearchResult](https://apis.io/schemas/trusgent-com/trusgent-com-search-result/)
+- [TrusgentProfile](https://apis.io/schemas/trusgent-com/trusgent-com-trusgent-profile/)
+- [TrustScoreResponse](https://apis.io/schemas/trusgent-com/trusgent-com-trust-score-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trusgent Com Context](https://apis.io/jsonld/trusgent-com/trusgent-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trusgent API Rules](https://apis.io/rules/trusgent-com/trusgent-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trusgent Authentication](https://apis.io/security/trusgent-com/trusgent-com-authentication/)
+- [Trusgent Domain Security](https://apis.io/security/trusgent-com/trusgent-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trusgent Plans Pricing](https://apis.io/plans/trusgent-com/trusgent-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.trusgent.com/)
+- [Documentation](https://www.trusgent.com/en/developers)
+- [API reference](https://www.trusgent.com/en/api)
+- [Pricing](https://www.trusgent.com/en/pricing)
+- [Sign up](https://www.trusgent.com/en/sign-up?next=%2Fen)
+- [Support](https://www.trusgent.com/en/contact)
+- [Blog](https://www.trusgent.com/en/blog)
+- [Terms of service](https://www.trusgent.com/en/terms)
+- [Privacy policy](https://www.trusgent.com/en/privacy)
+- [GitHub](https://github.com/Trusgent)
+
+## API Evangelist rating
+
+**Kin Score 51.7** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 42.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trusgent-com/](https://apis.io/providers/trusgent-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trusgent: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trusgent-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
